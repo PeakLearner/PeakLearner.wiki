@@ -4,16 +4,27 @@ The main file is where all the routes are registered with fastAPI, as well as th
 
 
 ### Modules
+
 Features: Routes used for handling the saving and retrieval of features, fairly self explanatory
+
 Handlers: Some legacy code, it isn't broken so I haven't really touched it
+
 [Hubs](./Hubs)
+
 [Jobs](./Jobs)
+
 [Labels](./Labels)
+
 Loss: Same thing as labels but with loss
+
 [Models](./Models)
+
 [Permissions](./Permissions)
+
 [Prediction](./Prediction)
+
 [User](./User)
+
 [util](./util)
 
 
