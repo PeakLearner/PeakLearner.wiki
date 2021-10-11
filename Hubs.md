@@ -6,5 +6,9 @@ getHubInfo: Returns information about a hub. Either in html form or json form de
 
 getJbrowseJsons: responsible for serving the hub info in a way that jbrowse can understand
 
-deleteHub: Provides a way to delete a hub from the server. All generated models/labels will remain, but the data wont be able to be used by users.
+deleteHub: Provides a way to delete a hub from the server. All generated models/labels will remain, but the data wont be able to be used by users. requires owner of hub
+
+uploadHubUrl: how hubs are uploaded to peaklearner. Will parse through several files as defined by UCSC and their [Track Hubs](https://genome.ucsc.edu/goldenPath/help/hgTrackHubHelp.html)
+
+setPublic: How to set a hub as public/private, requires permissions
 
