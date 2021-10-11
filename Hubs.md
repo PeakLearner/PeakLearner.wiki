@@ -12,3 +12,12 @@ uploadHubUrl: how hubs are uploaded to peaklearner. Will parse through several f
 
 setPublic: How to set a hub as public/private, requires permissions
 
+addTrack: Add a data track to a hub, requires permissions
+
+removeTrack: Remove data track from hub, requires permissions
+
+getUnlabeledRegion: Retrieves a region which is unlabeled, used by jbrowse to navigate to one
+
+getLabeledRegion: Retrieves a region which is labeled.
+
+
