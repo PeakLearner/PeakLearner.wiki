@@ -15,7 +15,7 @@ Handlers: Some legacy code, it isn't broken so I haven't really touched it
 
 [Labels](./Labels)
 
-Loss: Same thing as labels but with loss
+Loss: Same thing as Features but with loss instead
 
 [Models](./Models)
 
