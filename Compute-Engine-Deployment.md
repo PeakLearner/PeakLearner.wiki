@@ -1,3 +1,12 @@
+Environment setup:
+1. `git clone https://github.com/PeakLearner/PeakLearner.git`
+2. `cd PeakLearner/`
+3.`python3 -m pip install -r slurmRequirements.txt`
+4. `mkdir bin/`
+5. `cd bin/`
+6. `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64.v385/bigWigToBedGraph`
+7. `chmod a+x bigWigToBedGraph`
+
 There are a few options for compute unit deployment. 
 
 One is to run Slurm/runLoop.py. This is the current solution which is being used and is ran inside of a screen
