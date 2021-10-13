@@ -1,6 +1,6 @@
 Welcome to the PeakLearner wiki!
 
-For code documentation, see [Core](./Core)
+For code documentation, see [Code Organization](./Code-Organization)
 
 For Deployment, see [here](https://github.com/PeakLearner/PeakLearner/wiki/Web-Server-Deployment)
 
