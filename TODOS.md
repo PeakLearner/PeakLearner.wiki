@@ -1,3 +1,4 @@
 - Create another function similar to getDataPoints which computes intervals instead of single penalties, https://github.com/PeakLearner/PeakLearner/blob/main/core/Prediction/Prediction.py also another function similar to learn which runs internval regression instead of glmnet.
 - Create another function similar to jobToRefine which is called from getNoCorrectModelsJobs in core/Jobs/Jobs.py which uses math tricks full path of penalties algo. Current jobToRefine calls submitGridSearch, so we should make a similar function, submitIntervalSearch.
 - What if I wanted to add a label, say "peaks" where would I have to change the jbrowse plugins and server code?
+- What API endpoints can I hit to see the progress of the compute server over time? getAllFeatures, loss, getAllModelSummaries.
