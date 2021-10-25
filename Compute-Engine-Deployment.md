@@ -11,6 +11,6 @@ There are a few options for compute unit deployment.
 
 One is to run Slurm/runLoop.py. This is the current solution which is being used and is ran inside of a screen
 
-Another is to use PeakLearnerSlurm.sh as a template to write a slurm script for use on a slurm server.
+Another is to use PeakLearnerSlurm.sh as a template to write a slurm script for use on a slurm server. The output and chdir flags need to be changed for your configuration. There is also an option to add a venv or anaconda environment to the slurm script. The jobs can be spawned using sbatch --array=1-[num jobs] PeakLearnerSlurm.sh
 
 either Slurm/runLoop or Slurm/run needs to be ran at least once to generate the configuration file. Then, the url/port needs to be changed to allow for the compute unit to connect to the web server.
