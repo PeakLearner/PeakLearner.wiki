@@ -11,3 +11,5 @@ Basic linux knowledge
 For deployment on NAU's servers, I use this line
 `podman run --name PeakLearner -dp 9004:8080 -v /www/rc.nau.edu/peaklearner/:/build/PeakLearner/jbrowse/jbrowse/data/ pl`
 
+
+
