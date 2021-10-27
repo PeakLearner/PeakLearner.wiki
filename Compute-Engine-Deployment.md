@@ -17,6 +17,8 @@ either Slurm/runLoop.py or Slurm/run.py (called by SLURM script, does one job th
 
 ## XSEDE Deployment
 
+https://support.opensciencegrid.org/support/solutions/articles/12000024676-docker-and-singularity-containers
+
 Please try this image:
 /cvmfs/singularity.opensciencegrid.org/opensciencegrid/peaklearner:v1
 
@@ -32,5 +34,3 @@ Note that Docker attributes related to ENV and ENTRYPOINT/CMD are
 ignored. Your job will just be started inside the container.
 
 Let me know how that works out for you.
-
-https://support.opensciencegrid.org/support/solutions/articles/12000024676-docker-and-singularity-containers
