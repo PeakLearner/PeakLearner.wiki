@@ -1,7 +1,7 @@
 ## Development
 
 ### Web Server Setup
-1. `git clone https://github.com/deltarod/PeakLearner.git`
+1. `git clone https://github.com/PeakLearner/PeakLearner.git`
 2. `cd PeakLearner/`
 3. `mkdir bin`
 4. `cd bin/`
