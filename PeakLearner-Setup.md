@@ -20,7 +20,7 @@
 17. `python3 startServer.py`
 
 Optional data restore steps
-- folder is jbrowse/jbrowse/data
+- folder is jbrowse/jbrowse/data on webapps.ac.nau.edu
 - TODO what server is this on? (it is not in github)
 
 ### Compute Engine Setup
