@@ -19,6 +19,10 @@
 16. `cd ../../`
 17. `python3 startServer.py`
 
+Optional data restore steps
+- folder is jbrowse/jbrowse/data
+- TODO what server is this on? (it is not in github)
+
 ### Compute Engine Setup
 1. `git clone https://github.com/PeakLearner/PeakLearner.git`
 2. `cd PeakLearner/`
