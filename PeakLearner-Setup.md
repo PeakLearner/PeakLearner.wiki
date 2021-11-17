@@ -21,7 +21,13 @@
 
 Optional data restore steps
 - folder is jbrowse/jbrowse/data on webapps.ac.nau.edu
-- TODO what server is this on? (it is not in github)
+- Backups are stored in /www/rc.nau.edu/peaklearner/backups
+- I suggest running tar -cvf 2021-XX-XX.tar.gz 2021-XX-XX/ on the web server.
+- The files specifically need to be in jbrowse/jbrowse/data, however the folder needs to be named db.
+- copy the file using scp to jbrowse/jbrowse/data
+- scp user:webapps.ac.nau.edu:/www/rc.nau.edu/peaklearner/backups/2021-XX-XX.tar.gz .
+- tar -xvf 2021-XX-XX.tar.gz && mv 2021-XX-XX/ db/
+- and you should be good to go.
 
 ### Compute Engine Setup
 1. `git clone https://github.com/PeakLearner/PeakLearner.git`
