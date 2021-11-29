@@ -19,6 +19,10 @@
 16. `cd ../../`
 17. `python3 startServer.py`
 
+
+If using ubuntu version > 18.04, run
+`sudo apt-get install -y wget && wget http://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-6/libgfortran3_6.4.0-17ubuntu1_amd64.deb && sudo dpkg-deb -c libgfortran3_6.4.0-17ubuntu1_amd64.deb && sudo dpkg-deb -R libgfortran3_6.4.0-17ubuntu1_amd64.deb / && sudo rm -rf ./libgfortran3_6.4.0-17ubuntu1_amd64.deb /DEBIAN`
+
 Optional data restore steps
 - folder is jbrowse/jbrowse/data on webapps.ac.nau.edu
 - Backups are stored in /www/rc.nau.edu/peaklearner/backups
