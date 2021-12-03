@@ -1,5 +1,7 @@
 Run tests via `pytest tests`
 
+## Selenium version problems
+
 You need to fix versions if you see an error like
 ```
 E       selenium.common.exceptions.SessionNotCreatedException: Message: session not created: This version of ChromeDriver only supports Chrome version 95
