@@ -33,6 +33,9 @@ Optional data restore steps
 - tar -xvf 2021-XX-XX.tar.gz && mv 2021-XX-XX/ db/
 - and you should be good to go.
 
+How to resolve Error message(s): Could not load reference sequence definitions. RequestError: Unable to load http://localhost:8080/Public/H3K4me3_TDH_ENCODE/data/seq/refSeqs.json status: 404. There are files in jbrowse/jbrowse/data/genomes/hg19.
+
+
 ### Compute Engine Setup
 1. `git clone https://github.com/PeakLearner/PeakLearner.git`
 2. `cd PeakLearner/`
